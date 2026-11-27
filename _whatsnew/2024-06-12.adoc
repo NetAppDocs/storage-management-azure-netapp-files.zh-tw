@@ -4,6 +4,7 @@
 
 
 
+[[new-permission-required]]
 === 需要新的許可
 
 現在需要以下權限才能從BlueXP管理Azure NetApp Files磁碟區：

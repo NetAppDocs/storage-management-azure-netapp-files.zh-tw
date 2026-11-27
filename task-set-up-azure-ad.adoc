@@ -18,6 +18,8 @@ NetApp Console需要權限來設定和管理Azure NetApp Files。您可以透過
 
 
 
+[[step-1-create-the-application]]
+[[create-AD-application]]
 == 步驟 1：建立應用程式
 
 建立控制台可用於基於角色的存取控制的 Microsoft Entra 應用程式和服務主體。
@@ -69,6 +71,7 @@ image:screenshot_anf_client_secret.gif["Azure 入口網站的螢幕截圖，顯�
 
 
 
+[[step-2-assign-the-app-to-a-role]]
 == 步驟 2：將應用程式指派給角色
 
 您必須將服務主體綁定到您的 Azure 訂閱並為其指派具有所需權限的自訂角色。
@@ -138,6 +141,7 @@ image:screenshot_anf_app_role.png["Azure 入口網站的螢幕截圖，顯示了
 
 
 
+[[step-3-add-the-credentials-to-the-console]]
 == 步驟 3：將憑證新增至控制台
 
 建立Azure NetApp Files系統時，系統會提示您選擇與服務主體關聯的憑證。您需要在建立系統之前將這些憑證新增至控制台。

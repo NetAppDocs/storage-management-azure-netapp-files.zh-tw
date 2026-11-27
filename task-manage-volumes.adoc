@@ -18,6 +18,7 @@ summary: 設定係統後，您可以管理Azure NetApp Files帳戶、容量池�
 
 
 
+[[edit-a-volumes-size-and-tags]]
 == 編輯磁碟區的大小和標籤
 
 建立磁碟區後，您可以隨時修改其大小和標籤。
@@ -31,6 +32,7 @@ summary: 設定係統後，您可以管理Azure NetApp Files帳戶、容量池�
 
 
 
+[[change-the-volumes-service-level]]
 == 更改卷的服務級別
 
 建立磁碟區後，只要目標容量池已經存在，您就可以隨時變更服務等級。
@@ -47,6 +49,7 @@ summary: 設定係統後，您可以管理Azure NetApp Files帳戶、容量池�
 
 
 
+[[manage-snapshot-copies]]
 == 管理 Snapshot 副本
 
 快照副本提供了磁碟區的時間點副本。建立 Snapshot 副本、將資料還原到新磁碟區以及刪除 Snapshot 副本。
@@ -65,6 +68,7 @@ summary: 設定係統後，您可以管理Azure NetApp Files帳戶、容量池�
 
 
 
+[[delete-volumes]]
 == 刪除卷
 
 刪除不再需要的磁碟區。

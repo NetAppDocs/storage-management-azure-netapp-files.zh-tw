@@ -18,6 +18,7 @@ summary: 設定係統後，您可以建立Azure NetApp Files帳戶、容量池�
 
 
 
+[[create-volumes]]
 == 創建卷
 
 您可以在新的或現有的Azure NetApp Files帳戶中建立 NFS 或 SMB 磁碟區。
@@ -72,6 +73,7 @@ image:screenshot-protocol-smb.png["設定 SMB 磁碟區所需欄位的螢幕截�
 
 
 
+[[mount-volumes]]
 == 掛載卷
 
 從NetApp Console存取安裝說明，以便您可以將磁碟區安裝到主機。
